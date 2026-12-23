@@ -44,7 +44,7 @@ This Sunrise was built starting mid-February 2014 for a two-fold purpose:
 
 1. For the feature needs of the pending relaunch of [PM-Sherpa](http://pm-sherpa.com), 
 2. As an architecture study for [the WordPress Metadata team](http://make.wordpress.org/core/2014/02/28/metadata-project-meeting-notes/) [and on [GitHub](https://github.com/wordpress-metadata/)], and 
-3. As as proposed best-practice for WordPress plugin/theme/library architecture at [mikeschinkel.com](http://mikeschinkel.com) and for potential presentation at WordCamps and  instruction at WordPress training courses.
+3. As as proposed best-practice for WordPress plugin/theme/library architecture and for potential presentation at WordCamps and  instruction at WordPress training courses.
 
 _This_ Sunrise will be released out of beta as Sunrise v2.0.
 
