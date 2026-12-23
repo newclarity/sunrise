@@ -44,7 +44,7 @@ This Sunrise was built starting mid-February 2014 for a two-fold purpose:
 
 1. For the feature needs of the pending relaunch of [PM-Sherpa](http://pm-sherpa.com), 
 2. As an architecture study for [the WordPress Metadata team](http://make.wordpress.org/core/2014/02/28/metadata-project-meeting-notes/) [and on [GitHub](https://github.com/wordpress-metadata/)], and 
-3. As as proposed best-practice for WordPress plugin/theme/library architecture at [HardcoreWP.com](http://hardcorewp.com) and for potential presentation at WordCamps and  instruction at WordPress training courses.
+3. As as proposed best-practice for WordPress plugin/theme/library architecture at [mikeschinkel.com](http://mikeschinkel.com) and for potential presentation at WordCamps and  instruction at WordPress training courses.
 
 _This_ Sunrise will be released out of beta as Sunrise v2.0.
 
@@ -106,7 +106,7 @@ That's it, you're done! With the previous code in your theme's `functions.php` f
 
 ![](http://screenshots.newclarity.net/skitched-20140227-152353.png)
 
-Of course **we don't actually recommend using global functions for your hooks**. Instead [see this blog post](http://hardcorewp.com/2012/using-classes-as-code-wrappers-for-wordpress-plugins/) to learn how to use classes as code wrappers for your WordPress Plugin.
+Of course **we don't actually recommend using global functions for your hooks**. Instead [see this blog post](http://mikeschinkel.com/2012/using-classes-as-code-wrappers-for-wordpress-plugins/) to learn how to use classes as code wrappers for your WordPress Plugin.
 
 ##Usage
 Sunrise is designed to be as simple as possible to use yet still provide headroom for when the client says: _"But it must work **exactly** like this!"_ 
